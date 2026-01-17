@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Golden Plate</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 20px 20px 0 var(--primary-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Golden<span>Plate</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="page-header header-about">
+        <h1>About Us</h1>
+    </header>
+
+    <section class="section-padding container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h5 class="gold-text">Our Story</h5>
+                <h2>Cooking With Passion</h2>
+                <p>Founded in 2020, Golden Plate began with a simple mission: to serve authentic flavors in an elegant
+                    setting. Our journey started in a small kitchen with a big dream.</p>
+                <p style="margin-top: 20px;">We source the finest ingredients from local farmers and pair them with
+                    culinary techniques passed down through generations. Every dish tells a story.</p>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+                    alt="Chef cooking">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Golden Plate</h3>
+                <p>123 Culinary Avenue, Food City, FC 45678</p>
+                <p>+94 77 123 4567</p>
+                <p>info@goldenplate.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <p>Mon - Fri: 11:00 AM - 10:00 PM</p>
+                <p>Sat - Sun: 10:00 AM - 11:00 PM</p>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            <p>&copy; 2026 Golden Plate. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book A Table - Golden Plate</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Only page-specific overrides if needed */
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Golden<span>Plate</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active">Reserve</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="page-header header-contact">
+        <h1>Book Your Table</h1>
+    </header>
+
+    <section class="section-padding container">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Tables</button>
+            <button class="filter-btn" data-filter="solo">Solo ($10/hr)</button>
+            <button class="filter-btn" data-filter="couple">Couple ($15/hr)</button>
+            <button class="filter-btn" data-filter="family">Family ($25/hr)</button>
+        </div>
+
+        <div class="tables-grid" id="tablesGrid">
+            <!-- Tables will be injected by JS -->
+        </div>
+
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Confirm Reservation</h3>
+                <div class="close-modal">&times;</div>
+            </div>
+
+            <div class="modal-body">
+                <div class="booking-summary" id="bookingDetails">
+                    <!-- Auto filled -->
+                </div>
+
+                <form id="bookingForm">
+                    <input type="hidden" id="tableId">
+
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i>&nbsp; Your Name</label>
+                        <input type="text" id="custName" class="form-control" placeholder="Enter your full name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-id-card"></i>&nbsp; ID / Passport</label>
+                        <input type="text" id="custId" class="form-control" placeholder="ID Number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar-alt"></i>&nbsp; Date</label>
+                        <input type="date" id="bookDate" class="form-control" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-clock"></i>&nbsp; Start Time</label>
+                            <input type="time" id="startTime" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-history"></i>&nbsp; Duration</label>
+                            <input type="time" id="endTime" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="total-section">
+                        <div>
+                            <div class="total-label">Total Amount</div>
+                            <div style="font-size: 13px; color: #888;" id="durationDisplay">0 hrs</div>
+                        </div>
+                        <div class="total-price" id="totalDisplay">$0.00</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-block">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Golden Plate</h3>
+                <p>123 Culinary Avenue, Food City, FC 45678</p>
+                <p>+94 77 123 4567</p>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <p>Mon - Fri: 11:00 AM - 10:00 PM</p>
+                <p>Sat - Sun: 10:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            <p>&copy; 2026 Golden Plate. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
